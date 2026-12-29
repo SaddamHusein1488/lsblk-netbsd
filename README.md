@@ -69,7 +69,7 @@
 pkgin install rust clang
 set -x LIBCLANG_PATH /usr/pkg/lib
 cargo build --release
-install -m 755 target/release/nlsblk /usr/local/bin/
+install -m 755 target/release/nlsblk /usr/local/bin/ ```
 
 Архитектура
 
