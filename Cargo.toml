@@ -1,0 +1,21 @@
+[package]
+name = "nlsblk"
+version = "1.0.0"
+edition = "2021"
+license = "BSD-2-Clause"
+description = "util-linux lsblk clone for NetBSD (floppy-safe)"
+
+[[bin]]
+name = "nlsblk"
+path = "src/main.rs"
+
+[dependencies]
+libc = "0.2"
+
+[build-dependencies]
+bindgen = "0.71"
+
+[profile.release]
+opt-level = 2
+lto = "thin"
+strip = true
