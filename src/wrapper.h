@@ -1,0 +1,12 @@
+#include <sys/param.h>
+#include <sys/types.h>
+#include <sys/ioccom.h>
+#include <sys/ioctl.h>
+#include <sys/sysctl.h>
+#include <sys/disk.h>
+#include <sys/disklabel.h>
+#include <machine/disklabel.h>
+#include <sys/statvfs.h>
+#include <sys/mount.h>
+#include <sys/swap.h>
+#include <limits.h>
